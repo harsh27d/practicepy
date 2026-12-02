@@ -21,6 +21,7 @@ class hospital:
         else:
             self.stack.append(data)
             print("Stack is ", self.stack)
+            
     def display(self):
         if len(self.stack)==0:
             print("Stack is underflow")
