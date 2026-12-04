@@ -52,3 +52,4 @@ q.dequeue()
 
 print("Remaining Patients:")
 q.display()
+print("Thanks for visiting!")
