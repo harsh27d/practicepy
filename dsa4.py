@@ -48,6 +48,7 @@ q = PriorityQueue()
 q.enqueue("Patient 1", 3)
 q.enqueue("Patient 2", 1)
 q.enqueue("Patient 3", 2)
+q.enqueue("Patient 4", 4)
 
 print("Waiting Patients:")
 q.display()
