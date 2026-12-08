@@ -24,7 +24,21 @@ class DLL:
             temp.next = newnode
             newnode.prev = temp
 
-   
+    def delete(self):
+        if self.head is None:
+            print("List is empty")
+        else:
+            temp = self.head
+
+            if temp.next is None:
+                self.head = None
+            else:
+                while temp.next is not None:
+                    temp = temp.next
+
+                temp.prev.next = None
+
+            print("Deleted successfully")
 
     def display(self):
         temp = self.head
@@ -43,7 +57,7 @@ d.insert("Rohit")
 print("Employee List:")
 d.display()
 
-
+d.delete()
 
 print("After Deletion:")
 d.display()
