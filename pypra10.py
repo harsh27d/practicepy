@@ -1,8 +1,12 @@
-marks = [78, 85, 53, 95]
-total = 0
+import seaborn as sns
+import numpy as np
+import pandas as pd
+import matplotlib.pyplot as plt
+import matplotlib as mpl
 
-for m in marks:
-    total += m
+df = sns.load_dataset("iris")
 
-average = total / len(marks)
-print("Average", average)
+sepal = np.array(df['sepal_length'])
+
+print(sepal[:5])
+print(sepal.shape)
