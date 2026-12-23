@@ -10,3 +10,9 @@ sepal = np.array(df['sepal_length'])
 
 print(sepal[:5])
 print(sepal.shape)
+
+filtered_df = df[df['petal_length'] > 4.5]
+
+print(filtered_df)
+
+print(filtered_df['species'].value_counts())
